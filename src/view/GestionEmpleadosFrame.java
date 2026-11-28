@@ -139,9 +139,9 @@ public class GestionEmpleadosFrame extends JFrame {
         agregarFila(panel, gbc, y++, "Tipo:", cmbTipo, "Nombre:", txtNombre);
         agregarFila(panel, gbc, y++, "Apellido:", txtApellido, "Cédula:", txtCedula);
         agregarFila(panel, gbc, y++, "Cantidad de hijos:", txtHijos, "Horas trabajadas:", txtHoras);
-        agregarFila(panel, gbc, y++, "Fecha ingreso (dd/MM/yyyy):", txtFechaIngreso, "Fecha fin (dd/MM/yyyy):", txtFechaFin);
+        agregarFila(panel, gbc, y++, "Fecha ingreso:", txtFechaIngreso, "Fecha fin:", txtFechaFin);
         
-        JLabel lblAntiguedad = new JLabel("Antigüedad (años):");
+        JLabel lblAntiguedad = new JLabel("Antigüedad:");
         lblAntiguedad.setFont(new Font("Times New Roman", Font.BOLD, 15));
         lblAntiguedad.setForeground(COLOR_TEXTO);
         gbc.gridx = 0; gbc.gridy = y; gbc.weightx = 0; gbc.fill = GridBagConstraints.NONE;
